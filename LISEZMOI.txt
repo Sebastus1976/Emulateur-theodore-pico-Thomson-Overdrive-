@@ -1,0 +1,17 @@
+METTRE A JOUR LE DEPOT GITHUB - Theodore Pico rev 09b
+
+1. LES FICHIERS
+   Sur la page du depot : Add file > Upload files.
+   Ouvrez le dossier 1_fichiers_du_depot, selectionnez tout ce qu'il contient
+   (README.md, src, installateurs) et glissez-le dans la page.
+   GitHub remplace les fichiers du meme nom et garde tous les autres.
+   Message : rev 09b : memoire du MO6 en $B000-$EFFF
+
+2. LA RELEASE
+   Releases > Draft a new release > tag  rev09b , titre  Theodore Pico rev 09b
+   Joignez les deux fichiers du dossier 2_release.
+   Texte : MO6 et PC128 : la memoire vue en $B000-$EFFF est emulee.
+           Spacecraft MO6 fonctionne maintenant.
+
+Les installateurs de cette version ne contiennent que la disquette de test
+VDPDIAG, aucun jeu.
